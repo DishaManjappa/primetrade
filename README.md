@@ -89,10 +89,10 @@ npm install
 
 Create .env file:
 
-PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/backend_assignment
+PORT=your_port
+MONGO_URI=url
 JWT_SECRET=your_secret_key
-CLIENT_URL=http://localhost:3000
+CLIENT_URL=url
 
 Run backend:
 
