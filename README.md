@@ -50,8 +50,12 @@ Protected dashboard
 Add/Delete tasks
 Logout functionality
 API integration using Axios
+
 📂 Project Structure
-backend/
+
+backend-assignment = backend
+frontend = UI
+backend-assignment/
   ├── src/
   │   ├── config/
   │   ├── controllers/
@@ -160,3 +164,4 @@ Production-ready architecture foundation
 🙌 Conclusion
 
 This project demonstrates the ability to design and build a secure, scalable backend system with a functional frontend interface, following best practices in API development.
+
