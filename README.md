@@ -161,6 +161,14 @@ Production-ready architecture foundation
 👑 First Page
 ![First Page](./screenshots/firstpage.png)
 
+🧪 Postman Collection
+
+The Postman collection for testing all APIs is included in the repository:
+
+📂 `backend-assignment.postman_collection.json`
+
+You can import it into Postman and test all endpoints directly.
+
 🙌 Conclusion
 
 This project demonstrates the ability to design and build a secure, scalable backend system with a functional frontend interface, following best practices in API development.
